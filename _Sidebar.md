@@ -1,19 +1,19 @@
 ## Основная информация
-- [Главная](Home)
-- [Установка](Installation)
-- [Конфигурация](Configuration)
+- [Главная](Homeю)
+- [Установка](Installation.md)
+- [Конфигурация](Configuration.md)
 
 ## Системы плагина
-- [Система рецептов](Recipes)
-- [Система кислорода](Oxygen)
-- [Система профилей](Profiles)
+- [Система рецептов](Recipes.md)
+- [Система кислорода](Oxygen.md)
+- [Система профилей](Profiles.md)
 
 ## Управление
-- [Команды](Commands)
-- [Права доступа](Permissions)
+- [Команды](Commands.md)
+- [Права доступа](Permissions.md)
 
 ## Помощь
-- [FAQ (Часто задаваемые вопросы)](FAQ)
+- [FAQ (Часто задаваемые вопросы)](FAQ.md)
 
 ## Разработка
 - [Версия 2.0.75](https://github.com/FlasterMC/BloomyCore/releases/tag/2.0.75)
