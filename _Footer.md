@@ -1,0 +1,1 @@
+[GPL-3.0 license](https://github.com/FlasterMC/BloomyCore_Wiki?tab=GPL-3.0-1-ov-file#) 2024-2025 _Flaster
