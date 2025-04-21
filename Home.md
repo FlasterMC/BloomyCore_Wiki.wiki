@@ -1,4 +1,4 @@
-<h1 align="center">
+<h1 align="left">
   <img src="https://github.com/FlasterMC/BloomyCore_Wiki/blob/main/bloomy_logo.png" height=38 alt="Bloomy" />
   BloomyCore
 </h1>
